@@ -2,7 +2,7 @@
 
 *Independent Open Methodological Report (GitHub Release — Not Submitted for Journal Publication)*
 
-**thule | December 2026 | Affiliation: Independent Extracurricular Project (Master's Student, Monash University, Melbourne, VIC, Australia) | Contact: thulejung@gmail.com | Repository: https://github.com/thulejung-creator/er100-vf-endpoints | Funding / Conflicts of Interest: None declared (no external funding; no commercial or financial conflicts of interest)**
+**thule | December 2026 | Independent Research Project | Contact: via GitHub Issues | Repository: https://github.com/thulejung-creator/er100-vf-endpoints | Funding / Conflicts of Interest: None declared (no external funding; no commercial or financial conflicts of interest)**
 
 
 ## Abstract
