@@ -1,0 +1,25 @@
+{
+  "title": "Operating Characteristics of Pointwise Versus Global Visual Field Improvement Endpoints in Small-Sample Early-Phase Glaucoma Trials",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "description": "An independent empirical benchmark (Artes 2014, Indiana PWG, UWHVF) and cross-validated pure-SITA Standard Monte Carlo simulation (28,000 eyes) quantifying null false-positive rates, confirmation-visit error reduction, and equal-specificity detection power trade-offs for pointwise versus global visual field improvement endpoints in small-sample early-phase glaucoma neuroregeneration trials.",
+  "creators": [
+    {
+      "name": "thule"
+    }
+  ],
+  "keywords": [
+    "glaucoma",
+    "visual field",
+    "Humphrey 24-2",
+    "SITA Standard",
+    "clinical trial design",
+    "biostatistics",
+    "Monte Carlo simulation",
+    "ER-100",
+    "epigenetic reprogramming",
+    "ophthalmology"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}
