@@ -1,6 +1,6 @@
 # Operating Characteristics of Pointwise Versus Global Visual Field Improvement Endpoints in Small-Sample Early-Phase Glaucoma Trials
 
-**Author:** Thule Jung (Independent Extracurricular Project; Master's Student, Monash University)  
+**Author:** thule (Independent Extracurricular Project; Master's Student, Monash University)  
 **Date:** December 2026  
 **Format:** Open Methodological Technical Report & Reproducible Simulation Suite (GitHub Release)
 
@@ -10,6 +10,7 @@
 
 ## Read the Full Report
 
+- **Read Full Text Online (Markdown):** [`paper/ER100_Methodological_Report.md`](paper/ER100_Methodological_Report.md)
 - **PDF (GitHub Inline Reader):** [`paper/ER100_Methodological_Report.pdf`](paper/ER100_Methodological_Report.pdf)
 - **Word Document:** [`paper/ER100_Methodological_Report.docx`](paper/ER100_Methodological_Report.docx)
 - **Summary Tables:** [`tables/Table1_Case_and_Calibration.md`](tables/Table1_Case_and_Calibration.md) | [`tables/Table2_Reporting_Checklist.md`](tables/Table2_Reporting_Checklist.md)
@@ -44,6 +45,7 @@
 ```text
 er100-vf-endpoints/
 ├── paper/
+│   ├── ER100_Methodological_Report.md     # Full paper readable directly on GitHub
 │   ├── ER100_Methodological_Report.pdf    # Main report (renders directly on GitHub)
 │   └── ER100_Methodological_Report.docx   # Editable Word version
 ├── figures/                               # 300-dpi PNGs & vector PDFs (Figures 1–3)
