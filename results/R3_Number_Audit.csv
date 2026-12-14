@@ -1,0 +1,37 @@
+metric_label,manuscript_value,source_raw_value,source_file,source_row_index,source_column,status
+ref_1B1V_eye_fpr,23.71%,0.2370833680238142,R2_type1_factorial_results.csv,684,raw_eye_fpr,PASS
+ref_1B1V_cohort_fpr,14.20%,0.141973358104986,R2_type1_factorial_results.csv,684,raw_cohort_fpr,PASS
+ref_2B1V_eye_fpr,20.24%,0.2024078184141068,R2_type1_factorial_results.csv,702,raw_eye_fpr,PASS
+ref_2B1V_cohort_fpr,10.63%,0.1063219134195845,R2_type1_factorial_results.csv,702,raw_cohort_fpr,PASS
+ref_1B2V_eye_fpr,11.10%,0.110978362670231,R2_type1_factorial_results.csv,693,raw_eye_fpr,PASS
+ref_1B2V_cohort_fpr,3.42%,0.0342149281923528,R2_type1_factorial_results.csv,693,raw_cohort_fpr,PASS
+ref_2B2V_eye_fpr,7.79%,0.0779403993923094,R2_type1_factorial_results.csv,711,raw_eye_fpr,PASS
+ref_2B2V_cohort_fpr,1.73%,0.0172771875708599,R2_type1_factorial_results.csv,711,raw_cohort_fpr,PASS
+ref_1B1V_learn05_cohort_fpr,21.83%,0.2183405448369747,R2_type1_factorial_results.csv,792,raw_cohort_fpr,PASS
+ref_1B1V_learn10_cohort_fpr,32.70%,0.3270400592839269,R2_type1_factorial_results.csv,900,raw_cohort_fpr,PASS
+ref_n6_1B1V_cohort_fpr,14.95%,0.1495388218876112,R2_type1_factorial_results.csv,685,raw_cohort_fpr,PASS
+ref_n6_1B2V_cohort_fpr,2.11%,0.0210979832824938,R2_type1_factorial_results.csv,694,raw_cohort_fpr,PASS
+ref_n12_1B1V_cohort_fpr,13.21%,0.1321432504496292,R2_type1_factorial_results.csv,686,raw_cohort_fpr,PASS
+ref_n12_1B2V_cohort_fpr,0.68%,0.0068029667139448,R2_type1_factorial_results.csv,695,raw_cohort_fpr,PASS
+ref_unrounded_1B1V_cohort_fpr,21.69%,0.2169074851088059,R2_type1_factorial_results.csv,1008,raw_cohort_fpr,PASS
+power_fixed_diffuse_1.5,21.06%,0.2106174948015738,R2_type2_power_tradeoff.csv,2628,cohort_power,PASS
+power_TDbin_diffuse_1.5,22.73%,0.2272994717193658,R2_type2_power_tradeoff.csv,2631,cohort_power,PASS
+power_mean_diffuse_1.5,28.18%,0.2818035000264478,R2_type2_power_tradeoff.csv,2634,cohort_power,PASS
+power_fixed_diffuse_2.5,45.88%,0.4588001421069073,R2_type2_power_tradeoff.csv,2736,cohort_power,PASS
+power_TDbin_diffuse_2.5,49.21%,0.4921181899568767,R2_type2_power_tradeoff.csv,2739,cohort_power,PASS
+power_mean_diffuse_2.5,57.47%,0.5747110101242342,R2_type2_power_tradeoff.csv,2742,cohort_power,PASS
+power_fixed_focal_4,17.43%,0.1742718784398649,R2_type2_power_tradeoff.csv,2844,cohort_power,PASS
+power_TDbin_focal_4,26.08%,0.2607887163365581,R2_type2_power_tradeoff.csv,2847,cohort_power,PASS
+power_mean_focal_4,17.24%,0.172350961496299,R2_type2_power_tradeoff.csv,2850,cohort_power,PASS
+power_fixed_focal_6,35.89%,0.3588733537223306,R2_type2_power_tradeoff.csv,2952,cohort_power,PASS
+power_TDbin_focal_6,53.73%,0.5373203850360121,R2_type2_power_tradeoff.csv,2955,cohort_power,PASS
+power_mean_focal_6,29.18%,0.2917624860698134,R2_type2_power_tradeoff.csv,2958,cohort_power,PASS
+cal_mod_rmsd_mean,7.21 dB,7.208772830632339,R2_calibration_check.csv,20,rmsd_mean,PASS
+cal_mild_eye_rate,0.22%,0.0022248590922574,R2_calibration_check.csv,19,eye_rate,PASS
+artes_56d_pass,0/22 (0.0%),0.0,R15_empirical_benchmarks.csv,0,eye_pass_rate,PASS
+artes_56w_pass,0/28 (0.0%),0.0,R15_empirical_benchmarks.csv,1,eye_pass_rate,PASS
+indiana_56_112_pass,3/10 (30.0%),0.3,R15_empirical_benchmarks.csv,2,eye_pass_rate,PASS
+indiana_14_112_pass,5/22 (22.7%),0.22727272727272727,R15_empirical_benchmarks.csv,3,eye_pass_rate,PASS
+uwhvf_56w_pass,34/99 (34.3%),0.3434343434343434,R15_empirical_benchmarks.csv,4,eye_pass_rate,PASS
+uwhvf_56_112_pass,73/221 (33.0%),0.33031674208144796,R15_empirical_benchmarks.csv,5,eye_pass_rate,PASS
+math_counterexample_mean,−0.69 dB (−9/13 dB),-0.6923076923076923,R1_math_bound_check.py,0,unweighted_mean,PASS
