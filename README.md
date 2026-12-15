@@ -1,5 +1,8 @@
 # Operating Characteristics of Pointwise Versus Global Visual Field Improvement Endpoints in Small-Sample Early-Phase Glaucoma Trials
 
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25179162.svg)](https://doi.org/10.5281/zenodo.25179162)
+
 **Author:** thule (Independent Research Project) | **Contact:** [GitHub Issues](https://github.com/thulejung-creator/er100-vf-endpoints/issues)  
 **Date:** December 2026  
 **Format:** Open Methodological Technical Report & Reproducible Simulation Suite (GitHub Release)
