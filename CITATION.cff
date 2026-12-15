@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software or working paper, please cite it using the metadata from this file."
+type: software
+title: "Operating Characteristics of Pointwise Versus Global Visual Field Improvement Endpoints in Small-Sample Early-Phase Glaucoma Trials"
+authors:
+  - family-names: "thule"
+version: 1.0.0
+date-released: 2026-12-14
+doi: 10.5281/zenodo.25179162
+license: MIT
+repository-code: "https://github.com/thulejung-creator/er100-vf-endpoints"
+url: "https://doi.org/10.5281/zenodo.25179162"
+keywords:
+  - er-100
+  - glaucoma
+  - visual-field
+  - epigenetic-reprogramming
+  - clinical-trials
+  - biostatistics
+  - ophthalmology
+  - monte-carlo-simulation
